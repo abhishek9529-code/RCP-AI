@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 
-const API_URL = "http://localhost:8000";
-const WS_URL = "ws://localhost:8000/ws/chat";
+const API_URL = "https://rcp-ai.onrender.com";
+const WS_URL = "wss://rcp-ai.onrender.com/ws/chat";
 
 // =====================================================
 // HELPERS

@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import "./Dashboard.css";
 
-const API_URL = "http://localhost:8000";
+const API_URL = "https://rcp-ai.onrender.com";
 
 const readJSON = (key, fallback = []) => {
   try {
