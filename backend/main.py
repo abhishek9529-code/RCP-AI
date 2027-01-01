@@ -82,6 +82,7 @@ app.add_middleware(
     "http://localhost:5174",
     "http://localhost:5175",
     "https://rcp-ai.vercel.app",
+    "https://rcp-ai-1.onrender.com",
 ],
     allow_credentials=True,
     allow_methods=["*"],
